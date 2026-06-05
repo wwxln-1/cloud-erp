@@ -1,0 +1,2 @@
+# cloud-erp
+python_django_rest_api
